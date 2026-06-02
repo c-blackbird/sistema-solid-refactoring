@@ -1,0 +1,19 @@
+{
+  "name": "solid-refactoring",
+  "version": "1.0.0",
+  "description": "Refactoring con principios SOLID",
+  "scripts": {
+    "test": "cucumber-js",
+    "compile": "tsc",
+    "start-problema1": "ts-node src/problema1/solucion/demo.ts",
+    "start-problema2": "ts-node src/problema2/solucion/demo.ts",
+    "start-problema3": "ts-node src/problema3/solucion/demo.ts"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.9.0",
+    "@cucumber/cucumber-expressions": "^19.0.1",
+    "@types/node": "^20.19.41",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}
